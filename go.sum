@@ -33,10 +33,10 @@ github.com/redis/go-redis/extra/rediscmd/v9 v9.24.0 h1:gWs+ml481cQtddqKTMQZGkCtf
 github.com/redis/go-redis/extra/rediscmd/v9 v9.24.0/go.mod h1:+gZSjEd82iY0sjNw5tx0xIgnnBK9wrGQQjJcvX90Cts=
 github.com/redis/go-redis/extra/redisotel/v9 v9.24.0 h1:H5cP0vML2PKV0R/vZkds/yS2bnXOvsb03pxvtFgKVFM=
 github.com/redis/go-redis/extra/redisotel/v9 v9.24.0/go.mod h1:UoKpuOc+m3fA5L4BY7DmuOVjFqbnaPRtVPJO84fr9do=
-github.com/redis/go-redis/extra/redisprometheus/v9 v9.24.0 h1:mrHDf+hJlhrcVVW24QW+aMCnfPjc0EUy9GYDHHHUbGQ=
-github.com/redis/go-redis/extra/redisprometheus/v9 v9.24.0/go.mod h1:z+0F7auRNLDz+JlOL1k7wu0J4HfnLXeiee1lIiCSppk=
-github.com/redis/go-redis/v9 v9.24.0 h1:X1AnQHWaSfMeggDQm7UFad1YwJmoZxVm5XkaP0kr6nQ=
-github.com/redis/go-redis/v9 v9.24.0/go.mod h1:ted97kpLnB4S2KJkTkw+7GzRjgkFnU909IIrksu+ut4=
+github.com/redis/go-redis/extra/redisprometheus/v9 v9.24.1 h1:d5PQFkq1YKblISGj221Dgyteci4RfWhLbJwTzBRkyLE=
+github.com/redis/go-redis/extra/redisprometheus/v9 v9.24.1/go.mod h1:IjZk0h1QrklqtFYtIaJ6S4F8AajI3QwnPJnmdTD6Kac=
+github.com/redis/go-redis/v9 v9.24.1 h1:WZ9a1QO2mkLFLYyQ1IPFvS4xBuCuZy9eXtIxppdj/Z0=
+github.com/redis/go-redis/v9 v9.24.1/go.mod h1:ted97kpLnB4S2KJkTkw+7GzRjgkFnU909IIrksu+ut4=
 github.com/roadrunner-server/api-go/v6 v6.1.0 h1:kFgtRcHEqP0sMoEHoowy/7sfcIcKtmxdA2J1mTbS4qg=
 github.com/roadrunner-server/api-go/v6 v6.1.0/go.mod h1:UceM+mFs0NIS8uIN1zKAZODTsdttlW3vGlMre8F7qrI=
 github.com/roadrunner-server/api-plugins/v6 v6.0.0 h1:a8s4271vIeN+p7jXi+zsXjjjBPAuQ53Ki9Vf/BBEOyk=
