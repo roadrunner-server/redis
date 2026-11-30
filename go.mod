@@ -11,7 +11,7 @@ require (
 	github.com/redis/go-redis/v9 v9.24.0
 	github.com/roadrunner-server/api-go/v6 v6.1.0
 	github.com/roadrunner-server/api-plugins/v6 v6.0.0
-	github.com/roadrunner-server/endure/v2 v2.7.0
+	github.com/roadrunner-server/endure/v2 v2.7.1
 	github.com/roadrunner-server/errors v1.6.0
 	github.com/roadrunner-server/priority_queue v1.2.0
 	github.com/stretchr/testify v1.12.1
