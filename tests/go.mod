@@ -10,14 +10,14 @@ require (
 	github.com/roadrunner-server/api-plugins/v6 v6.0.0
 	github.com/roadrunner-server/config/v6 v6.0.1
 	github.com/roadrunner-server/endure/v2 v2.7.2
-	github.com/roadrunner-server/goridge/v4 v4.0.0
-	github.com/roadrunner-server/jobs/v6 v6.1.1
+	github.com/roadrunner-server/goridge/v4 v4.0.1
+	github.com/roadrunner-server/jobs/v6 v6.1.2
 	github.com/roadrunner-server/kv/v6 v6.0.0
 	github.com/roadrunner-server/logger/v6 v6.0.1
 	github.com/roadrunner-server/metrics/v6 v6.1.0
 	github.com/roadrunner-server/priority_queue v1.2.0
 	github.com/roadrunner-server/redis/v6 v6.1.0
-	github.com/roadrunner-server/rpc/v6 v6.0.0
+	github.com/roadrunner-server/rpc/v6 v6.0.1
 	github.com/roadrunner-server/server/v6 v6.0.0
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.47.0
@@ -52,7 +52,7 @@ require (
 	github.com/redis/go-redis/extra/redisprometheus/v9 v9.24.1 // indirect
 	github.com/roadrunner-server/errors v1.6.0 // indirect
 	github.com/roadrunner-server/events v1.1.0 // indirect
-	github.com/roadrunner-server/pool/v2 v2.0.0 // indirect
+	github.com/roadrunner-server/pool/v2 v2.0.1 // indirect
 	github.com/roadrunner-server/tcplisten v1.6.1 // indirect
 	github.com/sagikazarmark/locafero v0.12.0 // indirect
 	github.com/shirou/gopsutil v3.21.11+incompatible // indirect
