@@ -122,6 +122,30 @@ jobs:
       - run: go test -race -timeout 5m -run '^TestRedisJobs' .
         working-directory: tests
 
+  valkey_jobs:
+    name: Jobs on Valkey ${{ matrix.valkey }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        valkey: [ "8", "9" ]
+    services:
+      valkey:
+        image: valkey/valkey:${{ matrix.valkey }}
+        ports: ["16379:6379"]
+        options: --init --health-cmd "valkey-cli ping" --health-interval 2s --health-timeout 2s --health-retries 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+      - name: Install Valkey ${{ matrix.valkey }} for private test servers
+        run: |
+          mkdir "$RUNNER_TEMP/redis-bin"
+          docker cp "${{ job.services.valkey.id }}:/usr/local/bin/valkey-server" "$RUNNER_TEMP/redis-bin/redis-server"
+          echo "$RUNNER_TEMP/redis-bin" >> "$GITHUB_PATH"
+      - run: go test -race -timeout 5m -run '^TestRedisJobs' .
+        working-directory: tests
+
   codecov:
     name: Upload codecov
     runs-on: ubuntu-latest
