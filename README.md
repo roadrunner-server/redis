@@ -1,6 +1,6 @@
 # Redis plugin for RoadRunner
 
-Use Redis for [KV storage](https://docs.roadrunner.dev/key-value/redis) or as a Jobs backend. Jobs requires Redis 8.0 or later.
+Use Redis or Valkey for [KV storage](https://docs.roadrunner.dev/key-value/redis) or as a Jobs backend. Jobs uses Redis Streams and sorted sets. CI tests Jobs on Redis 8.0 and later, and on Valkey 8 and 9.
 
 ```yaml
 version: '3'

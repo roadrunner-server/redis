@@ -4,9 +4,7 @@ import (
 	"context"
 	"crypto/rand"
 	"errors"
-	"fmt"
 	"log/slog"
-	"strconv"
 	"strings"
 	"sync"
 	"time"
@@ -77,15 +75,6 @@ func New(ctx context.Context, client redis.UniversalClient, log *slog.Logger, q 
 	}
 	if cfg.Priority < 0 {
 		return nil, errors.New("redis jobs: pipeline priority must not be negative")
-	}
-	info, err := client.InfoMap(ctx, "server").Result()
-	if err != nil {
-		return nil, err
-	}
-	version := info["Server"]["redis_version"]
-	major, _, _ := strings.Cut(version, ".")
-	if n, err := strconv.Atoi(major); err != nil || n < 8 {
-		return nil, fmt.Errorf("redis jobs requires Redis 8.0 or later, got %q", version)
 	}
 	prefix := "rr:jobs:{" + cfg.Queue + "}:"
 	d := &Driver{
