@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.1.1](https://github.com/roadrunner-server/redis/compare/v6.1.0...v6.1.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **jobs:** remove the Redis 8.0 server version check ([fb1f0d0](https://github.com/roadrunner-server/redis/commit/fb1f0d0444d5903e57dfa6276da1889dacd95d34))
+* **jobs:** remove the Redis 8.0 server version check ([5c1a76e](https://github.com/roadrunner-server/redis/commit/5c1a76e46821dd30821c4045adb0266033a5687a))
+
 ## [6.1.0](https://github.com/roadrunner-server/redis/compare/v6.0.0...v6.1.0) (2026-11-22)
 
 
