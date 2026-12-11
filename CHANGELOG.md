@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.1.1 (2026-12-11)
+
+### 🎯 Core
+
+- 🐛 **Redis 6.2+ and Valkey compatibility**: Remove the Redis 8.0 `INFO server` version check in the Redis Jobs driver so Redis 6.2+ and Valkey 8 and 9 run Jobs pipelines without version rejection, and add Valkey 8 and 9 CI tests. See [PR #268](https://github.com/roadrunner-server/redis/pull/268).
+- 📦 **Dependencies**: Update `github.com/redis/go-redis/v9` (`redisotel/v9` and `redisprometheus/v9`) to `v9.24.1`, `github.com/roadrunner-server/endure/v2` to `v2.7.2`, OpenTelemetry packages to `v1.48.0`, test dependencies, CI PHP matrix to `8.6`, and the Go toolchain in `go.mod`, `tests/go.mod`, and `go.work` to `go1.27.5`.
+
 ## [6.1.0](https://github.com/roadrunner-server/redis/compare/v6.0.0...v6.1.0) (2026-11-22)
 
 
