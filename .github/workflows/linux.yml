@@ -42,13 +42,13 @@ jobs:
 
       - name: Install Redis
         run: |
-          sudo apt update
-          sudo apt-get install -y lsb-release curl gpg libnss3-tools
-          curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
+          sudo apt-get update
+          sudo apt-get install -y lsb-release curl gpg
+          curl -fsSL https://packages.redis.io/keys/deb | sudo gpg --dearmor --yes -o /usr/share/keyrings/redis-archive-keyring.gpg
           sudo chmod 644 /usr/share/keyrings/redis-archive-keyring.gpg
           echo "deb [signed-by=/usr/share/keyrings/redis-archive-keyring.gpg] https://packages.redis.io/deb $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/redis.list
           sudo apt-get update
-          sudo apt-get install redis
+          sudo apt-get install -y redis
 
       - name: Generate TLS certificates
         run: |
