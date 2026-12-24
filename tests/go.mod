@@ -6,19 +6,19 @@ toolchain go1.27.5
 
 require (
 	github.com/redis/go-redis/v9 v9.24.1
-	github.com/roadrunner-server/api-go/v6 v6.1.0
+	github.com/roadrunner-server/api-go/v6 v6.1.1
 	github.com/roadrunner-server/api-plugins/v6 v6.0.0
-	github.com/roadrunner-server/config/v6 v6.0.1
+	github.com/roadrunner-server/config/v6 v6.0.2
 	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/goridge/v4 v4.0.2
 	github.com/roadrunner-server/jobs/v6 v6.2.0
-	github.com/roadrunner-server/kv/v6 v6.0.0
+	github.com/roadrunner-server/kv/v6 v6.0.1
 	github.com/roadrunner-server/logger/v6 v6.0.1
 	github.com/roadrunner-server/metrics/v6 v6.2.0
 	github.com/roadrunner-server/priority_queue v1.2.0
 	github.com/roadrunner-server/redis/v6 v6.1.1
 	github.com/roadrunner-server/rpc/v6 v6.1.0
-	github.com/roadrunner-server/server/v6 v6.2.0
+	github.com/roadrunner-server/server/v6 v6.2.1
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/sdk/metric v1.48.0
@@ -45,7 +45,7 @@ require (
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.74.0 // indirect
+	github.com/prometheus/common v0.75.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/redis/go-redis/extra/rediscmd/v9 v9.24.1 // indirect
 	github.com/redis/go-redis/extra/redisotel/v9 v9.24.1 // indirect
