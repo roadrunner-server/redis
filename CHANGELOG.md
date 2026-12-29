@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.1.2](https://github.com/roadrunner-server/redis/compare/v6.1.1...v6.1.2) (2026-12-29)
+## 6.1.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **deps:** update endure to v2.7.3 ([34001e0](https://github.com/roadrunner-server/redis/commit/34001e094eca21c95bdc126d541f08dcb7bd0585))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/endure/v2` to `v2.7.3`, `github.com/roadrunner-server/api-go/v6` to `v6.1.1`, `github.com/prometheus/common` to `v0.75.0`, and `github.com/pandatix/go-abnf` to `v0.6.0`.
 
 ## 6.1.1 (2026-12-11)
 
