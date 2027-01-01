@@ -17,7 +17,7 @@ require (
 	github.com/roadrunner-server/metrics/v6 v6.2.0
 	github.com/roadrunner-server/priority_queue v1.2.0
 	github.com/roadrunner-server/redis/v6 v6.1.1
-	github.com/roadrunner-server/rpc/v6 v6.1.0
+	github.com/roadrunner-server/rpc/v6 v6.1.1
 	github.com/roadrunner-server/server/v6 v6.2.1
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
